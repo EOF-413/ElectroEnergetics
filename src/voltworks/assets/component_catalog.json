@@ -1,0 +1,264 @@
+[
+  {
+    "id": "resistor",
+    "source_class": "ResistorComponent",
+    "name": "Резистор",
+    "name_source": "item.voltworks.resistor",
+    "description": null,
+    "width": 5,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#8FAE79",
+    "category": "Пассивные"
+  },
+  {
+    "id": "capacitor",
+    "source_class": "CapacitorComponent",
+    "name": "Конденсатор",
+    "name_source": "item.voltworks.capacitor",
+    "description": null,
+    "width": 3,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#DF8F61",
+    "category": "Пассивные"
+  },
+  {
+    "id": "inductor",
+    "source_class": "InductorComponent",
+    "name": "Катушка индуктивности",
+    "name_source": "item.voltworks.inductor",
+    "description": null,
+    "width": 3,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#74C1B2",
+    "category": "Пассивные"
+  },
+  {
+    "id": "diode",
+    "source_class": "DiodeComponent",
+    "name": "Диод",
+    "name_source": "item.voltworks.diode",
+    "description": null,
+    "width": 5,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#7DA9D3",
+    "category": "Полупроводники"
+  },
+  {
+    "id": "bjt_npn",
+    "source_class": "NPNComponent",
+    "name": "Транзистор NPN",
+    "name_source": "item.voltworks.bjt_npn",
+    "description": null,
+    "width": 3,
+    "height": 2,
+    "pads": [
+      {
+        "x": 0,
+        "y": 0,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "index": 2,
+        "name": null
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#75B99B",
+    "category": "Полупроводники"
+  },
+  {
+    "id": "bjt_pnp",
+    "source_class": "PNPComponent",
+    "name": "Транзистор PNP",
+    "name_source": "item.voltworks.bjt_pnp",
+    "description": null,
+    "width": 3,
+    "height": 2,
+    "pads": [
+      {
+        "x": 2,
+        "y": 0,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "index": 2,
+        "name": null
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#F3CB68",
+    "category": "Полупроводники"
+  },
+  {
+    "id": "switch",
+    "source_class": "SwitchComponent",
+    "name": "Выключатель",
+    "name_source": "item.voltworks.switch",
+    "description": null,
+    "width": 4,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#66B7C2",
+    "category": "Управление"
+  },
+  {
+    "id": "button",
+    "source_class": "ButtonComponent",
+    "name": "Кнопка",
+    "name_source": "item.voltworks.button",
+    "description": null,
+    "width": 3,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#A8B6BA",
+    "category": "Управление"
+  },
+  {
+    "id": "light_bulb",
+    "source_class": "LightBulbComponent",
+    "name": "Лампа",
+    "name_source": "item.voltworks.light_bulb",
+    "description": null,
+    "width": 3,
+    "height": 3,
+    "pads": [
+      {
+        "x": 0,
+        "y": 1,
+        "index": 0,
+        "name": null
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "index": 1,
+        "name": null
+      }
+    ],
+    "ui_accent": "#A8B6BA",
+    "category": "Индикация"
+  },
+  {
+    "id": "connector",
+    "source_class": "ConnectorComponent",
+    "name": "Блок питания AC/DC",
+    "name_source": null,
+    "description": null,
+    "width": 6,
+    "height": 5,
+    "pads": [
+      {
+        "x": 0,
+        "y": 2,
+        "index": 0,
+        "name": "DC+"
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "index": 1,
+        "name": "DC−"
+      }
+    ],
+    "ui_accent": "#F0A34A",
+    "category": "Соединение"
+  }
+]

@@ -1,0 +1,1 @@
+"""Arcade application views."""
