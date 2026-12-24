@@ -9,9 +9,38 @@ class ScaledCoordinateView:
     def _initialize_scaled_coordinates(self, width, height):
         self._logical_width = width
         self._logical_height = height
+        self._background_camera = None
+        self._background_size = None
         self._scaled_camera = None
         self._scaled_window_size = None
         self._coordinate_transform = (1.0, 1.0, 0.0, 0.0)
+
+    def _draw_window_background(self, color):
+        screen_width, screen_height = self.window.ctx.screen.size
+        screen_size = (screen_width, screen_height)
+        if screen_size != self._background_size:
+            self._background_camera = arcade.Camera2D(
+                viewport=arcade.LBWH(0, 0, screen_width, screen_height),
+                position=(screen_width / 2, screen_height / 2),
+                projection=arcade.LBWH(
+                    -screen_width / 2,
+                    -screen_height / 2,
+                    screen_width,
+                    screen_height,
+                ),
+                window=self.window,
+            )
+            self._background_size = screen_size
+
+        self.clear(color)
+        self._background_camera.use()
+        arcade.draw_lbwh_rectangle_filled(
+            0,
+            0,
+            screen_width,
+            screen_height,
+            color,
+        )
 
     def _use_scaled_coordinates(self):
         self._update_scaled_camera()

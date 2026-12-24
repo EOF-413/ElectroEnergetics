@@ -77,7 +77,7 @@ class ClassicEditorView(
         self._move_dragged = False
 
     def on_draw(self):
-        self.clear(BACKGROUND)
+        self._draw_window_background(BACKGROUND)
         self._use_scaled_coordinates()
         self._buttons.clear()
         self._layout()

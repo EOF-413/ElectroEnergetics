@@ -84,7 +84,7 @@ class EditorView(
         self._board_panel = (0.0, 0.0, 0.0, 0.0)
 
     def on_draw(self):
-        self.clear(BACKGROUND)
+        self._draw_window_background(BACKGROUND)
         self._use_scaled_coordinates()
         self._buttons.clear()
         self._calculate_layout()
